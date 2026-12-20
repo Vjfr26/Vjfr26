@@ -9,6 +9,6 @@ Most of my professional work (ERP, inventory and logistics systems, client websi
 - [FinanzasAPP](https://github.com/Vjfr26/FinanzasAPP): personal and business finance app (Next.js, TypeScript) with invoice collection in Python and Playwright.
 - Browser games in Phaser: [Snake](https://github.com/Vjfr26/Snake), [MemoryCard](https://github.com/Vjfr26/MemoryCard), [Galactic](https://github.com/Vjfr26/Galactic), [Domino](https://github.com/Vjfr26/Domino) and [Forest Quest](https://github.com/Vjfr26/game).
 
-Portfolio and CV: [victorfernandes.vercel.app](https://victorfernandes.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/victor-jose-fernandes-rodriguez-67921a188/)
+Portfolio and CV: [victorfernandes.vercel.app](https://victorfernandes.vercel.app/)
 
 Open to full-time roles in Portugal or remote.
